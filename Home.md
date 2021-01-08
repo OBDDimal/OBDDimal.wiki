@@ -1,4 +1,4 @@
 ## Contribute to OBDDimal
-### [Patterns](contribute/patterns-main)
+### [Patterns](patterns)
 * Builder Pattern
 
